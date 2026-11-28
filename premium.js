@@ -1,5 +1,5 @@
 /* ============================================================
-   PIRAVEXBAY MSTS — PREMIUM LAYER SCRIPT
+   OLA SIMULATIONS MSTS — PREMIUM LAYER SCRIPT
    Small, progressive enhancements:
    scroll progress, card spotlight, hero panel tilt, "/" search.
    Safe to fail: the site works without this file.

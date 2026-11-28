@@ -1,5 +1,5 @@
 /* ============================================================
-   PIRAVEXBAY MSTS — DEEPAVALI FESTIVE SCRIPT (2026, optimised)
+   OLA SIMULATIONS MSTS — DEEPAVALI FESTIVE SCRIPT (2026, optimised)
    · decorates EVERY page: ribbon, toran, rangoli, hero greet,
      footer diya rows (idempotent — skips what already exists)
    · golden firework bursts + rising embers on a sky canvas,
@@ -43,7 +43,7 @@
         '<span class="dvl-diya"></span><span class="dvl-diya"></span><span class="dvl-diya"></span>' +
       '</div>' +
       '<h3>May your year glow like a thousand diyas</h3>' +
-      '<p>Shubh Deepavali <b>2026</b> — with love, from the piravexbay MSTS family</p>' +
+      '<p>Shubh Deepavali <b>2026</b> — with love, from the Ola Simulations MSTS family</p>' +
     '</div>';
 
   function dress() {
@@ -326,7 +326,7 @@
         '<div class="dvl-greet-diyas" aria-hidden="true">' +
           '<span class="dvl-diya"></span><span class="dvl-diya"></span><span class="dvl-diya"></span>' +
         '</div>' +
-        '<span class="dvl-greet-kicker">piravexbay MSTS &middot; Festival of Lights</span>' +
+        '<span class="dvl-greet-kicker">Ola Simulations MSTS &middot; Festival of Lights</span>' +
         '<h2 id="dvlGreetTitle">Shubh Deepavali</h2>' +
         '<div class="dvl-greet-rule" aria-hidden="true"></div>' +
         '<p>May a thousand diyas light your way &mdash; and may this season bring you ' +

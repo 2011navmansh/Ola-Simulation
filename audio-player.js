@@ -1,5 +1,5 @@
 /* ============================================================
-   PIRAVEXBAY MSTS — Aesthetic Audio Preview Player
+   OLA SIMULATIONS MSTS — Aesthetic Audio Preview Player
    ------------------------------------------------------------
    Turns every  <div class="abp" data-src="URL">  into a custom,
    gold-themed audio player (no native controls bar).

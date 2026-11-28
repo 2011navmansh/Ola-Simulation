@@ -1,5 +1,5 @@
 /* ============================================================
-   PIRAVEXBAY MSTS — Global Scripts
+   OLA SIMULATIONS MSTS — Global Scripts
    Navbar, mobile menu, universal search, counters, reveal,
    marquee, back-to-top, filters.
    ============================================================ */
@@ -153,7 +153,7 @@ window.AB_LENIS = null;
 
   /* ---------- Universal search ---------- */
   var INDEX = window.AB_SEARCH_INDEX || [
-    { t: 'Homepage', m: 'piravexbay MSTS — free gaming & train sim hub', ty: 'Page', u: 'index.html' },
+    { t: 'Homepage', m: 'Ola Simulations MSTS — free gaming & train sim hub', ty: 'Page', u: 'index.html' },
     { t: 'Genre Index', m: 'Every page, collection and resource in one index', ty: 'Page', u: 'genre.html' },
     { t: 'MSTS Addons Hub', m: 'Every Microsoft Train Simulator Indian addon in one hub', ty: 'MSTS', u: 'msts-addons.html' },
     { t: 'MSTS Folder Backup / Preinstalled', m: 'Complete preinstalled MSTS folder backup — 6 split 7z parts, free download', ty: 'MSTS', u: 'msts-folder-backup.html' },
@@ -169,11 +169,11 @@ window.AB_LENIS = null;
     { t: 'Softwares', m: 'Tools, utilities and patches', ty: 'Downloads', u: 'softwares.html' },
     { t: 'Adobe Premiere Pro 2026', m: 'Pre-installed video editing suite for Windows 10/11 64-bit — 3-part 7z · ~5.06 GB — free download', ty: 'Downloads', u: 'adobe-premiere-pro-2026.html' },
     { t: 'Tips and PDFs', m: 'PDF downloads, handy tips & free guides', ty: 'Guides', u: 'tips.html' },
-    { t: 'Why piravexbay MSTS', m: 'What makes the bay different', ty: 'Info', u: 'why-piravexbaymsts.html' },
-    { t: 'About Us', m: 'Know more about piravexbay MSTS', ty: 'Info', u: 'about-us.html' },
+    { t: 'Why Ola Simulations MSTS', m: 'What makes the bay different', ty: 'Info', u: 'why-piravexbaymsts.html' },
+    { t: 'About Us', m: 'Know more about Ola Simulations MSTS', ty: 'Info', u: 'about-us.html' },
     { t: 'MSTS Donation', m: 'Support the MSTS community & creators', ty: 'Support', u: 'msts-donation.html' },
     { t: 'DMCA', m: 'Copyright policy & takedown requests', ty: 'Legal', u: 'dmca.html' },
-    { t: 'Privacy Policy', m: 'How piravexbay MSTS handles data', ty: 'Legal', u: 'privacy-policy.html' },
+    { t: 'Privacy Policy', m: 'How Ola Simulations MSTS handles data', ty: 'Legal', u: 'privacy-policy.html' },
     { t: 'MGW.LHB.V9.COMBO', m: 'Full MGW LHB V9 sound combo — coach, bogie and brake audio — free rar download', ty: 'MSTS', u: 'mgw-lhb-v9-combo-download.html' },
     { t: 'SD_LHB_V1', m: 'LHB sound pack V1 — free rar download', ty: 'MSTS', u: 'sd-lhb-v1-download.html' },
     { t: 'SD_LHB_V2', m: 'LHB sound pack V2 — free rar download', ty: 'MSTS', u: 'sd-lhb-v2-download.html' },
@@ -205,7 +205,7 @@ window.AB_LENIS = null;
     { t: 'Gallery — Page 4', m: 'MSTS routes, locomotives and screenshots — gallery part 4', ty: 'Page', u: 'gallery4.html' },
     { t: 'Gallery — Page 5', m: 'MSTS routes, locomotives and screenshots — gallery part 5', ty: 'Page', u: 'gallery5.html' },
     { t: 'Gallery — Page 6', m: 'MSTS routes, locomotives and screenshots — gallery part 6', ty: 'Page', u: 'gallery6.html' },
-    { t: 'Games', m: 'Free game repacks and downloads on piravexbay MSTS', ty: 'Downloads', u: 'games.html' },
+    { t: 'Games', m: 'Free game repacks and downloads on Ola Simulations MSTS', ty: 'Downloads', u: 'games.html' },
     { t: 'GitHub Release Push Command', m: 'One PowerShell command to tag a release and upload assets via gh CLI', ty: 'Guides', u: 'github-release-push-command.html' },
     { t: 'GTA.San.Andreas.Repack', m: 'GTA San Andreas v2.0 classic open-world action repack — free download', ty: 'Downloads', u: 'https://linkhost.dpdns.org/ath-gta-san-andreas-repack' },
     { t: 'Horn by BK — 11 Horns Pack', m: '11 hand-tuned Indian loco horns in one classic collection — free rar download', ty: 'MSTS', u: 'https://linkhost.dpdns.org/horn-by-bk-11-horns-pack' },
@@ -569,7 +569,7 @@ window.AB_LENIS = null;
       '<div class="don-card">' +
         '<button class="don-close" type="button" aria-label="Close donation popup" data-don-close>&#10005;</button>' +
         '<div class="don-badge">MSTS &amp; RailWorks Community</div>' +
-        '<h3 id="donTitle">Enjoying <span>piravexbay MSTS</span>?</h3>' +
+        '<h3 id="donTitle">Enjoying <span>Ola Simulations MSTS</span>?</h3>' +
         '<p class="don-txt">Loving the Indian routes, locomotives and sounds? Support the MSTS &amp; RailWorks addon creators and keep every download 100% free for everyone.</p>' +
         '<div class="don-btns">' +
           '<a href="https://docs.google.com/forms/d/e/1FAIpQLSez0NfEJZIGAePycFk0E-s8qAbOqifycc32dlFzXu9G7Shcig/viewform?usp=header" target="_blank" rel="noopener" data-no-don class="don-btn don-btn-3">I Have Addons To Share</a>' +

@@ -124,3 +124,51 @@
   s.onload = boot;
   document.head.appendChild(s);
 })();
+
+/* Site-wide notice: announces the new name and domain for 5 seconds on page open. */
+(function () {
+  'use strict';
+  if (window.__AB_DOMAIN_NOTICE) return;
+  window.__AB_DOMAIN_NOTICE = true;
+
+  var TEXT = 'Site name and domain changing to Olasimulation.dpdns.org by 10 Dec';
+
+  function show() {
+    if (document.getElementById('ab-domain-notice') || !document.body) return;
+
+    var css = document.createElement('style');
+    css.textContent = [
+      '.ab-notice{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483647;display:flex;align-items:center;gap:12px;max-width:min(92vw,520px);padding:14px 16px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(17,17,20,.96);color:#ecebe6;font:14px/1.45 system-ui,sans-serif;box-shadow:0 18px 50px rgba(0,0,0,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);animation:ab-notice-in .45s cubic-bezier(.16,1,.3,1) both}',
+      '.ab-notice.is-out{animation:ab-notice-out .35s ease-in forwards}',
+      '.ab-notice-dot{width:8px;height:8px;flex:none;border-radius:50%;background:#ffd27a;box-shadow:0 0 0 4px rgba(255,210,122,.16)}',
+      '.ab-notice-body{display:flex;flex-direction:column;gap:2px}',
+      '.ab-notice-body strong{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff}',
+      '.ab-notice button{margin-left:auto;padding:0 2px;border:0;background:transparent;color:rgba(255,255,255,.55);font-size:20px;line-height:1;cursor:pointer}',
+      '.ab-notice button:hover{color:#fff}',
+      '@keyframes ab-notice-in{from{opacity:0;transform:translate(-50%,18px)}to{opacity:1;transform:translate(-50%,0)}}',
+      '@keyframes ab-notice-out{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,18px)}}',
+      '@media(max-width:600px){.ab-notice{bottom:16px;font-size:13px}}'
+    ].join('');
+    document.head.appendChild(css);
+
+    var box = document.createElement('div');
+    box.id = 'ab-domain-notice';
+    box.className = 'ab-notice';
+    box.setAttribute('role', 'status');
+    box.innerHTML = '<span class="ab-notice-dot"></span><div class="ab-notice-body"><strong>Important update</strong><span>' + TEXT + '</span></div><button type="button" aria-label="Dismiss notice">&times;</button>';
+    document.body.appendChild(box);
+
+    var timer = setTimeout(hide, 5000);
+    function hide() {
+      clearTimeout(timer);
+      box.classList.add('is-out');
+      setTimeout(function () {
+        if (box.parentNode) box.parentNode.removeChild(box);
+      }, 350);
+    }
+    box.querySelector('button').addEventListener('click', hide);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show);
+  else show();
+})();

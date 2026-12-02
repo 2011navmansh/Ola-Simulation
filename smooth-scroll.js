@@ -135,7 +135,6 @@
   /* ModelScope serves the file with Content-Disposition: attachment, so a copy on a
      CDN that streams audio inline is used for playback. Source link stays below. */
   var SOUND_URL = 'https://cdn.jsdelivr.net/gh/premiumcaps11-design/ola-notification-sound@master/notify.wav';
-  var SOURCE_URL = 'https://www.modelscope.ai/datasets/navmansh/nasdiasdf/file/view/master/notify.wav?id=64053';
   var audio = null;
 
   function playSound() {
@@ -159,8 +158,6 @@
       '.ab-notice-dot{width:8px;height:8px;flex:none;border-radius:50%;background:#ffd27a;box-shadow:0 0 0 4px rgba(255,210,122,.16)}',
       '.ab-notice-body{display:flex;flex-direction:column;gap:2px}',
       '.ab-notice-body strong{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff}',
-      '.ab-notice-source{color:rgba(255,255,255,.5)!important;font-size:12px;text-decoration:underline;text-underline-offset:2px}',
-      '.ab-notice-source:hover{color:#fff!important}',
       '.ab-notice-close{margin-left:auto;padding:0 2px;border:0;background:transparent;color:rgba(255,255,255,.55);font-size:20px;line-height:1;cursor:pointer;flex:none}',
       '.ab-notice-close:hover{color:#fff}',
       '@keyframes ab-notice-in{from{opacity:0;transform:translate(-50%,18px)}to{opacity:1;transform:translate(-50%,0)}}',
@@ -173,7 +170,7 @@
     box.id = 'ab-domain-notice';
     box.className = 'ab-notice';
     box.setAttribute('role', 'status');
-    box.innerHTML = '<span class="ab-notice-dot"></span><div class="ab-notice-body"><strong>Important update</strong><span>' + TEXT + '</span><a class="ab-notice-source" href="' + SOURCE_URL + '" target="_blank" rel="noopener">Source file</a></div><button class="ab-notice-close" type="button" aria-label="Dismiss notice">&times;</button>';
+    box.innerHTML = '<span class="ab-notice-dot"></span><div class="ab-notice-body"><strong>Important update</strong><span>' + TEXT + '</span></div><button class="ab-notice-close" type="button" aria-label="Dismiss notice">&times;</button>';
     document.body.appendChild(box);
     playSound();
 

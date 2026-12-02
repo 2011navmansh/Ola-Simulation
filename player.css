@@ -20,10 +20,24 @@
 
 /* host-page containers: make the player fill the existing frame */
 .vid-frame > .vb-player { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; }
-.video-card > .vb-player { aspect-ratio: 16 / 9; max-height: 520px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .14); }
-@media (max-width: 640px) { .video-card > .vb-player { max-height: none; } }
+.video-card > .vb-player { aspect-ratio: 16 / 9; max-height: none; width: calc(100% + 32px); margin: 0 -16px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .14); }
+/* wider inline stage for the Ola tutorial cards */
+.vid:has(> .vid-frame > .vb-player) { width: min(1440px, calc(100vw - 48px)); max-width: none; margin-left: 50%; transform: translateX(-50%); }
+@media (max-width: 640px) { .video-card > .vb-player { width: 100%; margin: 0; } }
 /* the host page's own buffering overlay is replaced by the player loader */
 .vid-frame > .vid-load { display: none !important; }
+
+/* fullscreen: override host-page caps on the video element */
+.vb-player:fullscreen, .vb-player:-webkit-full-screen {
+  width: 100vw !important; height: 100vh !important;
+  max-height: none !important; aspect-ratio: auto !important; border-radius: 0 !important;
+}
+.vb-player:fullscreen .vb-stage, .vb-player:-webkit-full-screen .vb-stage { inset: 0 !important; }
+.vb-player:fullscreen .vb-video, .vb-player:-webkit-full-screen .vb-video {
+  width: 100% !important; height: 100% !important;
+  max-width: none !important; max-height: none !important; aspect-ratio: auto !important;
+  object-fit: contain;
+}
 
 .vb-player button { font-family: inherit; color: inherit; cursor: pointer; }
 .vb-player a { color: inherit; }
@@ -45,9 +59,9 @@
 .vb-player.ui-hidden .vb-sheet { opacity: 0; visibility: hidden; pointer-events: none; }
 
 .vb-stage { position: absolute; inset: 0; background: #000; overflow: hidden; }
-.vb-video {
+.vb-player .vb-video {
   position: absolute; inset: 0; width: 100%; height: 100%;
-  max-width: none; max-height: none; aspect-ratio: auto;
+  max-width: none !important; max-height: none !important; aspect-ratio: auto !important;
   object-fit: contain; background: #000; display: block; border: 0; border-radius: 0;
 }
 

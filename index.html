@@ -96,6 +96,26 @@ html.has-intro{overflow:hidden}
   .lu-head{flex-direction:column;align-items:flex-start;gap:26px}
 }
 </style>
+<style id="smooth-reveal">
+  @keyframes srIn {
+    from { opacity: 0; transform: translateY(32px); }
+    to   { opacity: 1; transform: none; }
+  }
+  .sr-intro {
+    animation: srIn .9s cubic-bezier(.22,.61,.36,1) backwards;
+    animation-delay: var(--d, 0ms);
+  }
+  .sr-hide {
+    opacity: 0; transform: translateY(38px);
+    transition: opacity .9s cubic-bezier(.22,.61,.36,1), transform .9s cubic-bezier(.22,.61,.36,1);
+    transition-delay: var(--d, 0ms);
+  }
+  .sr-hide.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .sr-intro { animation: none; }
+    .sr-hide { opacity: 1; transform: none; transition: none; }
+  }
+</style>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -576,6 +596,35 @@ html.has-intro{overflow:hidden}
   });
   document.querySelector('.ft-top-btn').addEventListener('click', function () {
     scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
+})();
+</script>
+<script>
+(function () {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var base = document.documentElement.classList.contains('has-intro') ? 2600 : 0;
+
+  document.querySelectorAll('.p-title,.p-lede,.hero-actions,.p-note,.p-trust').forEach(function (el, i) {
+    el.classList.add('sr-intro');
+    el.style.setProperty('--d', (base + i * 110) + 'ms');
+  });
+
+  var targets = document.querySelectorAll('.lu-head,.wwd-head,.hww-head,.wk-head,.tl-head,.cta-inner,.ft-col,.wwd-card,.hw-glass,.wk-slot,.ab-card,.tl-card,.ec-card');
+  var observer = new IntersectionObserver(function (entries, obs) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+  targets.forEach(function (el, i) {
+    if (el.getBoundingClientRect().top > innerHeight - 60) {
+      el.classList.add('sr-hide');
+      el.style.setProperty('--d', ((i % 6) * 80) + 'ms');
+      observer.observe(el);
+    }
   });
 })();
 </script>

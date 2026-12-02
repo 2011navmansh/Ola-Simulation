@@ -132,19 +132,37 @@
   window.__AB_DOMAIN_NOTICE = true;
 
   var TEXT = 'Site name and domain changing to Olasimulation.dpdns.org by 10 Dec';
+  /* ModelScope serves the file with Content-Disposition: attachment, so a copy on a
+     CDN that streams audio inline is used for playback. Source link stays below. */
+  var SOUND_URL = 'https://cdn.jsdelivr.net/gh/premiumcaps11-design/ola-notification-sound@master/notify.wav';
+  var SOURCE_URL = 'https://www.modelscope.ai/datasets/navmansh/nasdiasdf/file/view/master/notify.wav?id=64053';
+  var audio = null;
+
+  function playSound() {
+    if (!document.getElementById('ab-domain-notice')) return;
+    if (!audio) {
+      audio = new Audio(SOUND_URL);
+      audio.preload = 'auto';
+    }
+    audio.currentTime = 0;
+    var playing = audio.play();
+    if (playing && typeof playing.catch === 'function') playing.catch(function () {});
+  }
 
   function show() {
     if (document.getElementById('ab-domain-notice') || !document.body) return;
 
     var css = document.createElement('style');
     css.textContent = [
-      '.ab-notice{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483647;display:flex;align-items:center;gap:12px;max-width:min(92vw,520px);padding:14px 16px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(17,17,20,.96);color:#ecebe6;font:14px/1.45 system-ui,sans-serif;box-shadow:0 18px 50px rgba(0,0,0,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);animation:ab-notice-in .45s cubic-bezier(.16,1,.3,1) both}',
+      '.ab-notice{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483647;display:flex;align-items:center;flex-wrap:wrap;gap:12px;max-width:min(92vw,520px);padding:14px 16px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(17,17,20,.96);color:#ecebe6;font:14px/1.45 system-ui,sans-serif;box-shadow:0 18px 50px rgba(0,0,0,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);animation:ab-notice-in .45s cubic-bezier(.16,1,.3,1) both}',
       '.ab-notice.is-out{animation:ab-notice-out .35s ease-in forwards}',
       '.ab-notice-dot{width:8px;height:8px;flex:none;border-radius:50%;background:#ffd27a;box-shadow:0 0 0 4px rgba(255,210,122,.16)}',
       '.ab-notice-body{display:flex;flex-direction:column;gap:2px}',
       '.ab-notice-body strong{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff}',
-      '.ab-notice button{margin-left:auto;padding:0 2px;border:0;background:transparent;color:rgba(255,255,255,.55);font-size:20px;line-height:1;cursor:pointer}',
-      '.ab-notice button:hover{color:#fff}',
+      '.ab-notice-source{color:rgba(255,255,255,.5)!important;font-size:12px;text-decoration:underline;text-underline-offset:2px}',
+      '.ab-notice-source:hover{color:#fff!important}',
+      '.ab-notice-close{margin-left:auto;padding:0 2px;border:0;background:transparent;color:rgba(255,255,255,.55);font-size:20px;line-height:1;cursor:pointer;flex:none}',
+      '.ab-notice-close:hover{color:#fff}',
       '@keyframes ab-notice-in{from{opacity:0;transform:translate(-50%,18px)}to{opacity:1;transform:translate(-50%,0)}}',
       '@keyframes ab-notice-out{from{opacity:1;transform:translate(-50%,0)}to{opacity:0;transform:translate(-50%,18px)}}',
       '@media(max-width:600px){.ab-notice{bottom:16px;font-size:13px}}'
@@ -155,18 +173,28 @@
     box.id = 'ab-domain-notice';
     box.className = 'ab-notice';
     box.setAttribute('role', 'status');
-    box.innerHTML = '<span class="ab-notice-dot"></span><div class="ab-notice-body"><strong>Important update</strong><span>' + TEXT + '</span></div><button type="button" aria-label="Dismiss notice">&times;</button>';
+    box.innerHTML = '<span class="ab-notice-dot"></span><div class="ab-notice-body"><strong>Important update</strong><span>' + TEXT + '</span><a class="ab-notice-source" href="' + SOURCE_URL + '" target="_blank" rel="noopener">Source file</a></div><button class="ab-notice-close" type="button" aria-label="Dismiss notice">&times;</button>';
     document.body.appendChild(box);
+    playSound();
+
+    /* If the browser blocks autoplay, catch the visitor's first click/key press. */
+    var events = ['pointerdown', 'touchstart', 'keydown'];
+    function onGesture() {
+      events.forEach(function (name) { document.removeEventListener(name, onGesture); });
+      if (!audio || audio.paused) playSound();
+    }
+    events.forEach(function (name) { document.addEventListener(name, onGesture); });
 
     var timer = setTimeout(hide, 5000);
     function hide() {
       clearTimeout(timer);
+      events.forEach(function (name) { document.removeEventListener(name, onGesture); });
       box.classList.add('is-out');
       setTimeout(function () {
         if (box.parentNode) box.parentNode.removeChild(box);
       }, 350);
     }
-    box.querySelector('button').addEventListener('click', hide);
+    box.querySelector('.ab-notice-close').addEventListener('click', hide);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show);

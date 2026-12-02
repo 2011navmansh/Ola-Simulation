@@ -131,7 +131,7 @@
   if (window.__AB_DOMAIN_NOTICE) return;
   window.__AB_DOMAIN_NOTICE = true;
 
-  var TEXT = 'Site name and domain changing to Olasimulation.dpdns.org by 10 Dec';
+  var TEXT = 'Site name and domain changing to <a href="https://olasimulation.qd.je" target="_blank" rel="noopener">olasimulation.qd.je</a>';
   /* ModelScope serves the file with Content-Disposition: attachment, so a copy on a
      CDN that streams audio inline is used for playback. Source link stays below. */
   var SOUND_URL = 'https://cdn.jsdelivr.net/gh/premiumcaps11-design/ola-notification-sound@master/notify.wav';
@@ -158,6 +158,7 @@
       '.ab-notice-dot{width:8px;height:8px;flex:none;border-radius:50%;background:#ffd27a;box-shadow:0 0 0 4px rgba(255,210,122,.16)}',
       '.ab-notice-body{display:flex;flex-direction:column;gap:2px}',
       '.ab-notice-body strong{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff}',
+      '.ab-notice-body a{color:#fff;text-decoration:underline;text-underline-offset:2px;text-decoration-color:rgba(255,255,255,.45)}',
       '.ab-notice-close{margin-left:auto;padding:0 2px;border:0;background:transparent;color:rgba(255,255,255,.55);font-size:20px;line-height:1;cursor:pointer;flex:none}',
       '.ab-notice-close:hover{color:#fff}',
       '@keyframes ab-notice-in{from{opacity:0;transform:translate(-50%,18px)}to{opacity:1;transform:translate(-50%,0)}}',
@@ -197,3 +198,5 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show);
   else show();
 })();
+
+

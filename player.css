@@ -20,10 +20,10 @@
 
 /* host-page containers: make the player fill the existing frame */
 .vid-frame > .vb-player { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; }
-.video-card > .vb-player { aspect-ratio: 16 / 9; max-height: none; width: calc(100% + 32px); margin: 0 -16px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .14); }
+.video-card > .vb-player { aspect-ratio: 16 / 9; max-height: none; width: min(1200px, calc(100vw - 48px)); max-width: none; margin-left: 50%; transform: translateX(-50%); border-radius: 14px; border: 1px solid rgba(255, 255, 255, .14); }
 /* wider inline stage for the Ola tutorial cards */
 .vid:has(> .vid-frame > .vb-player) { width: min(1440px, calc(100vw - 48px)); max-width: none; margin-left: 50%; transform: translateX(-50%); }
-@media (max-width: 640px) { .video-card > .vb-player { width: 100%; margin: 0; } }
+@media (max-width: 640px) { .video-card > .vb-player { width: 100%; margin: 0; transform: none; } }
 /* the host page's own buffering overlay is replaced by the player loader */
 .vid-frame > .vid-load { display: none !important; }
 

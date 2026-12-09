@@ -168,6 +168,7 @@
         '<div class="vb-sheet__page" data-page="speed" hidden>' +
           '<button class="vb-sheet__back" data-back>' + ICONS.back + ' Playback Speed</button>' +
           '<div class="vb-sheet__title">Speed</div>' +
+          '<button class="vb-speed-opt" data-speed="0.25">0.25x</button>' +
           '<button class="vb-speed-opt" data-speed="0.5">0.5x</button>' +
           '<button class="vb-speed-opt active" data-speed="1">1x</button>' +
           '<button class="vb-speed-opt" data-speed="1.5">1.5x</button>' +

@@ -39,7 +39,15 @@
   }
 
   /* wsrv.nl WebP render, reached through DuckDuckGo's image proxy. */
+  var MODELSCOPE = {
+    'Jn90NjCj/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg',
+    'qMcqKtb6/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_2.jpg',
+    '3RCJPNyp/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_3.jpg',
+    'G3KmKBnb/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_4.jpg',
+    'gkBk9f0D/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_5.jpg',
+  };
   function cdn(id, size) {
+    if (MODELSCOPE[id]) return MODELSCOPE[id];
     var src = 'https://i.postimg.cc/' + id;
     var ddg = 'https://external-content.duckduckgo.com/iu/?u=' + encodeURIComponent(src) + '&f=1&nofb=1';
     return 'https://wsrv.nl/?url=' + encodeURIComponent(ddg) + '&' + size + '&output=webp&q=82&we';
@@ -47,6 +55,7 @@
 
   /* Fallback render (WordPress Photon) if wsrv.nl drops a frame. */
   function photon(id, size) {
+    if (MODELSCOPE[id]) return MODELSCOPE[id];
     return 'https://i0.wp.com/i.postimg.cc/' + id + '?' + size + '&quality=82';
   }
 

@@ -131,7 +131,7 @@
   if (window.__AB_DOMAIN_NOTICE) return;
   window.__AB_DOMAIN_NOTICE = true;
 
-  var TEXT = 'Site name and domain changing to <a href="https://olasimulation.qd.je" target="_blank" rel="noopener">olasimulation.qd.je</a>';
+  var TEXT = 'Site name and domain changing to <a href="https://olasimulation.dpdns.org" target="_blank" rel="noopener">olasimulation.dpdns.org</a> by 20 Dec';
   /* ModelScope serves the file with Content-Disposition: attachment, so a copy on a
      CDN that streams audio inline is used for playback. Source link stays below. */
   var SOUND_URL = 'https://cdn.jsdelivr.net/gh/premiumcaps11-design/ola-notification-sound@master/notify.wav';

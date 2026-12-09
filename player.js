@@ -25,7 +25,7 @@
       { t: 'DB Tracks, in one click', u: 'msts-tutorial-db-tracks.html', d: 'Download & install high quality DB Tracks textures.', img: THUMB.db },
       { t: 'Fix Activity Error & Edit Consists', u: 'msts-tutorial-fix-activity-error.html', d: 'TSRE5 in MSTS / OpenRails — 100% working.', img: THUMB.fix },
       { t: 'Installing and Patching MSTS', u: 'msts-tutorial-old-msts-installation-files.html', d: 'MSTS for Windows 11 (2022 Edition).', img: THUMB.install },
-      { t: 'Create Activity in MSTS', u: 'msts-tutorial-make-activity-old-editor.html', d: 'Commentary · MSTS Open Rails, old editor.', img: THUMB.fix },
+      { t: 'Create Activity in MSTS', u: 'msts-tutorial-make-activity-old-editor.html', d: 'Commentary · MSTS Open Rails, old editor.' },
       { t: 'High Quality Skydome', u: 'msts-tutorial-skydome.html', d: 'Change the sky to the next level in MSTS.', img: THUMB.skydome },
       { t: 'Old MSTS Installation Files', u: 'old-msts-installation-files-tutorials.html', d: 'Every installation file, in one guide.', img: THUMB.install },
       { t: 'Dakshina Madhya Railway', u: 'dakshina-madhya-railway.html', d: 'Secunderabad to Hubli — the real DMR-1 preview.', img: THUMB.dmr }

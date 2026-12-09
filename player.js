@@ -66,7 +66,7 @@
     if (document.querySelector('link[data-vb-player-css]')) return;
     var link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = 'player.css';
+    link.href = 'player.css?v=2';
     link.setAttribute('data-vb-player-css', '');
     (document.head || document.documentElement).appendChild(link);
   }

@@ -19,7 +19,7 @@
   var OPT_FULL = '&w=1600&output=webp&q=82&we';
   var OPT_CARD = '&width=800&output=webp&q=82&we';
   var MIRRORS = [
-    'https://wsrv.nl/?url=https%3A%2F%2Fiili.io%2F',
+    'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=iili.io',
     'https://images.weserv.nl/?url=https%3A%2F%2Fiili.io%2F'
   ];
   var POOL = [

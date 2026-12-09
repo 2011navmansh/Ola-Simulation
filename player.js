@@ -6,12 +6,12 @@
   'use strict';
 
   var THUMB = {
-    db: 'https://i.postimg.cc/28pgqY5z/thumbnail-1h-Ks3n-OWf4A-1280x720.jpg',
-    fix: 'https://i.postimg.cc/6p1Cb9gL/thumbnail-k169e-Qzptg8-1280x720.jpg',
-    install: 'https://i.postimg.cc/L5kL0vVy/image.png',
-    skydome: 'https://i.postimg.cc/pr82vd1V/thumbnail-1Dyj-Jpz-JGc-M-1280x720.jpg',
-    dmr: 'https://iili.io/nV4zzBe.png',
-    manager: 'https://i.ytimg.com/vi/z5AgfYmEIW0/hqdefault.jpg'
+    db: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-1h-Ks3n-OWf4A-1280x720.jpg',
+    fix: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-k169e-Qzptg8-1280x720.jpg',
+    install: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=image.png',
+    skydome: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-1Dyj-Jpz-JGc-M-1280x720.jpg',
+    dmr: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=nV4zzBe.png',
+    manager: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=hqdefault.jpg'
   };
   var GROUPS = {
     linkhold: [
@@ -34,12 +34,12 @@
 
   /* original Booming Bulls button artwork (same PNG files as the course player) */
   var IMG = {
-    back10: 'https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-archive-lab-834/repo?Revision=master&FilePath=Untitled.png',
-    fwd10: 'https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-archive-lab-159/repo?Revision=master&FilePath=Untitled.png',
-    settings: 'https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-archive-zero-406/repo?Revision=master&FilePath=Untitled.png',
-    full: 'https://www.modelscope.ai/api/v1/datasets/navmansh/quartz-grid-x92-448/repo?Revision=master&FilePath=Untitled.png',
-    epPrev: 'https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-archive-zero-717/repo?Revision=master&FilePath=Untitled.png',
-    epNext: 'https://www.modelscope.ai/api/v1/datasets/navmansh/quartz-grid-prime-415/repo?Revision=master&FilePath=Untitled.png'
+    back10: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled.png',
+    fwd10: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_2.png',
+    settings: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_3.png',
+    full: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_4.png',
+    epPrev: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_5.png',
+    epNext: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_6.png'
   };
   function png(url) { return '<img src="' + url + '" alt="" />'; }
 

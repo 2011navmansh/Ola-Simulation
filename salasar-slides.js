@@ -40,11 +40,11 @@
 
   /* wsrv.nl WebP render, reached through DuckDuckGo's image proxy. */
   var MODELSCOPE = {
-    'Jn90NjCj/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg',
-    'qMcqKtb6/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_2.jpg',
-    '3RCJPNyp/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_3.jpg',
-    'G3KmKBnb/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_4.jpg',
-    'gkBk9f0D/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_5.jpg',
+    'Jn90NjCj/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg',
+    'qMcqKtb6/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_2.jpg',
+    '3RCJPNyp/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_3.jpg',
+    'G3KmKBnb/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_4.jpg',
+    'gkBk9f0D/New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live.jpg': 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=New-NDR-Punjab-Route-13005-Howrah-Amritsar-Mail-MSTS-Ludhiana-Amritsar-Full-Journey-Live_5.jpg',
   };
   function cdn(id, size) {
     if (MODELSCOPE[id]) return MODELSCOPE[id];

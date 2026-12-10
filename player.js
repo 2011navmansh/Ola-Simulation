@@ -6,12 +6,12 @@
   'use strict';
 
   var THUMB = {
-    db: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-1h-Ks3n-OWf4A-1280x720.jpg',
-    fix: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-k169e-Qzptg8-1280x720.jpg',
-    install: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=image.png',
-    skydome: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-1Dyj-Jpz-JGc-M-1280x720.jpg',
-    dmr: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=nV4zzBe.png',
-    manager: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=hqdefault.jpg'
+    db: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-1h-Ks3n-OWf4A-1280x720.jpg',
+    fix: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-k169e-Qzptg8-1280x720.jpg',
+    install: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=image.png',
+    skydome: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=thumbnail-1Dyj-Jpz-JGc-M-1280x720.jpg',
+    dmr: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=nV4zzBe.png',
+    manager: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=hqdefault.jpg'
   };
   var GROUPS = {
     linkhold: [
@@ -34,12 +34,12 @@
 
   /* original Booming Bulls button artwork (same PNG files as the course player) */
   var IMG = {
-    back10: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled.png',
-    fwd10: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_2.png',
-    settings: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_3.png',
-    full: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_4.png',
-    epPrev: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_5.png',
-    epNext: 'https://www.modelscope.ai/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_6.png'
+    back10: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled.png',
+    fwd10: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_2.png',
+    settings: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_3.png',
+    full: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_4.png',
+    epPrev: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_5.png',
+    epNext: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&FilePath=Untitled_6.png'
   };
   function png(url) { return '<img src="' + url + '" alt="" />'; }
 

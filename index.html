@@ -96,6 +96,40 @@ html.has-intro{overflow:hidden}
   .lu-head{flex-direction:column;align-items:flex-start;gap:26px}
 }
 </style>
+<style id="latest-cards">
+.lu-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:clamp(22px,2.6vw,30px);margin-bottom:clamp(38px,4.6vw,64px)}
+.lu-card{background:var(--char);border:1px solid var(--line);border-radius:24px;padding:10px 10px 0;display:flex;flex-direction:column;overflow:hidden;transition:transform .45s var(--ease),border-color .45s var(--ease)}
+.lu-card:hover{transform:translateY(-4px);border-color:var(--line-2)}
+.lu-media{display:block;position:relative;overflow:hidden;border-radius:16px;aspect-ratio:16/10;background:var(--gray)}
+.lu-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}
+.lu-card:hover .lu-media img{transform:scale(1.035)}
+.lu-badges{position:absolute;top:10px;left:10px;display:flex;gap:6px;z-index:2}
+.lu-badge{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:999px;line-height:1}
+.lu-badge-new{background:#2f7bff;color:#fff}
+.lu-badge-free{background:rgba(10,11,13,.82);color:#fff}
+.lu-index{position:absolute;left:0;bottom:0;z-index:2;background:rgba(255,255,255,.94);color:#17171c;border-radius:0 10px 0 0;font-family:var(--mono);font-size:10px;letter-spacing:.1em;padding:5px 10px}
+.lu-body{padding:14px 8px 16px;display:flex;flex-direction:column;flex:1}
+.lu-author{font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}
+.lu-author .lu-meta{font-family:var(--mono);font-size:11px;color:var(--faint);white-space:nowrap}
+.lu-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.lu-tags span{font-family:var(--mono);font-size:10px;letter-spacing:.05em;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:3px 8px;background:rgba(255,255,255,.05)}
+.lu-name{font-size:17px;line-height:1.28;letter-spacing:-.012em;margin-top:9px;font-weight:650}
+.lu-name a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#2f7bff}
+.lu-desc{font-size:13.5px;color:var(--muted);margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
+.lu-foot{display:flex;align-items:center;gap:9px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.lu-free{margin-right:auto;font-weight:700;font-size:15px;color:var(--text)}
+.lu-fav{width:40px;height:40px;border-radius:50%;border:1px solid var(--line-2);background:rgba(255,255,255,.05);display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;transition:border-color .3s var(--ease),background .3s var(--ease)}
+.lu-fav svg{width:18px;height:18px;fill:none;stroke:var(--muted);stroke-width:2}
+.lu-fav:hover{border-color:rgba(255,255,255,.35)}
+.lu-fav.is-saved{border-color:rgba(255,77,77,.55)}
+.lu-fav.is-saved svg{fill:#ff4d4d;stroke:#ff4d4d}
+.lu-view{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 18px;border-radius:999px;font-size:13.5px;font-weight:600;background:#2f7bff;color:#fff;white-space:nowrap;transition:background .3s var(--ease)}
+.lu-view:hover{background:#1f6bf5}
+@media(max-width:1180px){.lu-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:880px){.lu-grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+@media(max-width:560px){.lu-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.lu-card,.lu-media img,.lu-fav,.lu-view{transition:none}.lu-card:hover{transform:none}.lu-card:hover .lu-media img{transform:none}}
+</style>
 <style id="smooth-reveal">
   @keyframes srIn {
     from { opacity: 0; transform: translateY(32px); }
@@ -228,9 +262,81 @@ html.has-intro{overflow:hidden}
       <div class="lu-head">
         <div>
           <h2 class="lu-title" id="latest-title">Latest uploads</h2>
-          <p class="lu-sub">Newest first</p>
+          <p class="lu-sub">Five random picks from the bay</p>
         </div>
         <a class="lu-stats-btn" href="https://linkhost.dpdns.org/" target="_blank" rel="noopener">View storage stats <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="lu-grid" id="latestGrid">
+        <article class="lu-card">
+          <a class="lu-media" href="konkan-coastal-link-the-beginning.html" aria-label="Konkan Coastal Link — The Beginning">
+            <span class="lu-badges"><span class="lu-badge lu-badge-new">New</span><span class="lu-badge lu-badge-free">Free</span></span>
+            <img src="https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&amp;FilePath=nVrps9f.png" alt="Konkan Coastal Link screenshot" loading="lazy" decoding="async">
+            <span class="lu-index">01 / 5</span>
+          </a>
+          <div class="lu-body">
+            <div class="lu-author"><span>by Ola Simulations</span><span class="lu-meta">~11.34 GB</span></div>
+            <div class="lu-tags"><span>Routes</span></div>
+            <h3 class="lu-name"><a href="konkan-coastal-link-the-beginning.html">Konkan Coastal Link — The Beginning</a></h3>
+            <p class="lu-desc">The original Konkan coastal run with sea-level curves, tunnels, river bridges and monsoon scenery.</p>
+            <div class="lu-foot"><span class="lu-free">FREE</span><button type="button" class="lu-fav" data-save="konkan-coastal-link-the-beginning" aria-pressed="false" aria-label="Save Konkan Coastal Link — The Beginning" title="Save pick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button><a class="lu-view" href="konkan-coastal-link-the-beginning.html">View Page <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </article>
+        <article class="lu-card">
+          <a class="lu-media" href="mgw-wap7-v17-download.html" aria-label="MGW WAP7 V17 Sound Pack">
+            <span class="lu-badges"><span class="lu-badge lu-badge-new">New</span><span class="lu-badge lu-badge-free">Free</span></span>
+            <img src="https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&amp;FilePath=nVrmXe4.png" alt="MSTS sound pack screenshot" loading="lazy" decoding="async">
+            <span class="lu-index">02 / 5</span>
+          </a>
+          <div class="lu-body">
+            <div class="lu-author"><span>by MGW</span><span class="lu-meta">RAR</span></div>
+            <div class="lu-tags"><span>Sound Pack</span></div>
+            <h3 class="lu-name"><a href="mgw-wap7-v17-download.html">MGW WAP7 V17 Sound Pack</a></h3>
+            <p class="lu-desc">MGW WAP7 V17 sound pack for MSTS &amp; Open Rails. One free RAR archive, direct download, no sign-up.</p>
+            <div class="lu-foot"><span class="lu-free">FREE</span><button type="button" class="lu-fav" data-save="mgw-wap7-v17-download" aria-pressed="false" aria-label="Save MGW WAP7 V17 Sound Pack" title="Save pick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button><a class="lu-view" href="mgw-wap7-v17-download.html">View Page <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </article>
+        <article class="lu-card">
+          <a class="lu-media" href="https://linkhost.dpdns.org/neyxpbonhm" target="_blank" rel="noopener" aria-label="BGPro — Broad Gauge Productions">
+            <span class="lu-badges"><span class="lu-badge lu-badge-new">New</span><span class="lu-badge lu-badge-free">Free</span></span>
+            <img src="https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&amp;FilePath=nVrmazN.png" alt="Broad Gauge Productions locomotive screenshot" loading="lazy" decoding="async">
+            <span class="lu-index">03 / 5</span>
+          </a>
+          <div class="lu-body">
+            <div class="lu-author"><span>by BGPro</span><span class="lu-meta">19 files</span></div>
+            <div class="lu-tags"><span>Production</span></div>
+            <h3 class="lu-name"><a href="https://linkhost.dpdns.org/neyxpbonhm" target="_blank" rel="noopener">BGPro — Broad Gauge Productions</a></h3>
+            <p class="lu-desc">Amrit Bharat trainset, Freight Pack 2025, 3-phase and EMD locomotives, LHB/ICF coach packs, EMUs and common assets.</p>
+            <div class="lu-foot"><span class="lu-free">FREE</span><button type="button" class="lu-fav" data-save="bgpro-broad-gauge-productions" aria-pressed="false" aria-label="Save BGPro — Broad Gauge Productions" title="Save pick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button><a class="lu-view" href="https://linkhost.dpdns.org/neyxpbonhm" target="_blank" rel="noopener">View Page <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </article>
+        <article class="lu-card">
+          <a class="lu-media" href="mgw-wdp4d-v4-download.html" aria-label="MGW WDP4D V4 Sound Pack">
+            <span class="lu-badges"><span class="lu-badge lu-badge-new">New</span><span class="lu-badge lu-badge-free">Free</span></span>
+            <img src="https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&amp;FilePath=nVrpYYb.png" alt="MSTS sound pack screenshot" loading="lazy" decoding="async">
+            <span class="lu-index">04 / 5</span>
+          </a>
+          <div class="lu-body">
+            <div class="lu-author"><span>by MGW</span><span class="lu-meta">7Z</span></div>
+            <div class="lu-tags"><span>Sound Pack</span></div>
+            <h3 class="lu-name"><a href="mgw-wdp4d-v4-download.html">MGW WDP4D V4 Sound Pack</a></h3>
+            <p class="lu-desc">MGW WDP4D V4 sound pack for MSTS &amp; Open Rails. One free 7Z archive, direct download, no sign-up.</p>
+            <div class="lu-foot"><span class="lu-free">FREE</span><button type="button" class="lu-fav" data-save="mgw-wdp4d-v4-download" aria-pressed="false" aria-label="Save MGW WDP4D V4 Sound Pack" title="Save pick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button><a class="lu-view" href="mgw-wdp4d-v4-download.html">View Page <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </article>
+        <article class="lu-card">
+          <a class="lu-media" href="msts-route-tgnc-bhagalpur-update.html" aria-label="TGNC Bhagalpur Update">
+            <span class="lu-badges"><span class="lu-badge lu-badge-new">New</span><span class="lu-badge lu-badge-free">Free</span></span>
+            <img src="https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/allimagesai/repo?Revision=master&amp;FilePath=nVrpkjp.png" alt="MSTS route screenshot" loading="lazy" decoding="async">
+            <span class="lu-index">05 / 5</span>
+          </a>
+          <div class="lu-body">
+            <div class="lu-author"><span>by Navmansh</span><span class="lu-meta">~7.95 GB</span></div>
+            <div class="lu-tags"><span>Routes</span></div>
+            <h3 class="lu-name"><a href="msts-route-tgnc-bhagalpur-update.html">TGNC Bhagalpur Update</a></h3>
+            <p class="lu-desc">The Great Northern Corridor Bhagalpur route — the Ganga-side Bhagalpur–Sahibganj loop, Sultanganj, Kahalgaon and Vikramshila.</p>
+            <div class="lu-foot"><span class="lu-free">FREE</span><button type="button" class="lu-fav" data-save="msts-route-tgnc-bhagalpur-update" aria-pressed="false" aria-label="Save TGNC Bhagalpur Update" title="Save pick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button><a class="lu-view" href="msts-route-tgnc-bhagalpur-update.html">View Page <span aria-hidden="true">&rarr;</span></a></div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -601,6 +707,42 @@ html.has-intro{overflow:hidden}
 </script>
 <script>
 (function () {
+  var grid = document.getElementById('latestGrid');
+  if (!grid) return;
+  var cards = Array.prototype.slice.call(grid.children);
+  for (var i = cards.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = cards[i]; cards[i] = cards[j]; cards[j] = tmp;
+  }
+  cards.forEach(function (card, idx) {
+    grid.appendChild(card);
+    var ix = card.querySelector('.lu-index');
+    if (ix) ix.textContent = String(idx + 1).padStart(2, '0') + ' / ' + cards.length;
+  });
+  var KEY = 'ola-latest-saved';
+  function saved() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
+  function sync() {
+    var list = saved();
+    grid.querySelectorAll('[data-save]').forEach(function (btn) {
+      var on = list.indexOf(btn.getAttribute('data-save')) > -1;
+      btn.classList.toggle('is-saved', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.title = on ? 'Remove from saved' : 'Save pick';
+    });
+  }
+  grid.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('[data-save]') : null;
+    if (!btn) return;
+    var slug = btn.getAttribute('data-save'), list = saved(), i = list.indexOf(slug);
+    if (i > -1) list.splice(i, 1); else list.push(slug);
+    try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (err) {}
+    sync();
+  });
+  sync();
+})();
+</script>
+<script>
+(function () {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var base = document.documentElement.classList.contains('has-intro') ? 2600 : 0;
 
@@ -609,7 +751,7 @@ html.has-intro{overflow:hidden}
     el.style.setProperty('--d', (base + i * 110) + 'ms');
   });
 
-  var targets = document.querySelectorAll('.lu-head,.wwd-head,.hww-head,.wk-head,.tl-head,.cta-inner,.ft-col,.wwd-card,.hw-glass,.wk-slot,.ab-card,.tl-card,.ec-card');
+  var targets = document.querySelectorAll('.lu-head,.wwd-head,.hww-head,.wk-head,.tl-head,.cta-inner,.ft-col,.wwd-card,.hw-glass,.wk-slot,.ab-card,.tl-card,.ec-card,.lu-card');
   var observer = new IntersectionObserver(function (entries, obs) {
     entries.forEach(function (entry) {
       if (entry.isIntersecting) {

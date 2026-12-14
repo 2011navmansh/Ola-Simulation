@@ -225,7 +225,7 @@ window.AB_LENIS = null;
     { t: 'Narmada V2 Route', m: 'West Central Railway Narmada valley corridor — 4 RAR parts — free', ty: 'MSTS', u: 'msts-route-narmada-v2.html' },
     { t: 'NFR Version 2.2 Update with Acts', m: 'Guwahati–New Jalpaiguri corridor with activity pack — 9 ZIP parts — free', ty: 'MSTS', u: 'msts-route-nfr-v2-2-update-with-acts.html' },
     { t: 'NORTHERN DIVINE PATHANKOT UPDATE', m: 'Pathankot Jn to Jalandhar Cantt extension — 3 RAR parts — free', ty: 'MSTS', u: 'msts-route-northen-divine-pathankot-update.html' },
-    { t: 'TIIC Dehradun Update', m: 'Refreshed Dehradun route with better scenery - one download link - free', ty: 'MSTS', u: 'msts-route-tiic-dehradun-update.html' },
+    { t: 'TIIC Jhansi Kanpur Update', m: 'The Imperial Indian Corridor Jhansi Kanpur route update - 4 RAR parts, about 14.65 GB - free', ty: 'MSTS', u: 'msts-route-tiic-jhansi-kanpur-update.html' },
     { t: 'Narmada V2 Activities', m: 'Kamayani, Jhelum, Karnataka Express and more — 4 activities — free', ty: 'MSTS', u: 'narmada-v2-route-activities.html' },
     { t: 'NFR V2.2 Latest Route Acts', m: '6 ready-to-run NFR V2.2 activities — free downloads', ty: 'MSTS', u: 'nfr-v2-2-latest-route-acts.html' },
     { t: 'SHRI SALASAR LUDHINA UPDATE ACTS', m: '16 activities for the Ludhiana Junction update — free downloads', ty: 'MSTS', u: 'https://linkhost.dpdns.org/bsonjcextp.html' },

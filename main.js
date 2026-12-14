@@ -166,7 +166,7 @@ window.AB_LENIS = null;
     { t: 'MSTS Sounds', m: 'Realistic horn, engine & brake sounds', ty: 'MSTS', u: 'msts-sounds.html' },
     { t: 'MSTS Reshades', m: 'ReShade presets & graphics packs', ty: 'MSTS', u: 'msts-reshades.html' },
     { t: 'Activities', m: 'MSTS activities & scenarios', ty: 'MSTS', u: 'activity.html' },
-    { t: 'Softwares', m: 'Tools, utilities and patches', ty: 'Downloads', u: 'softwares.html' },
+    { t: 'Softwares', m: 'Tools, utilities and patches', ty: 'Downloads', u: 'https://aeuploads.dpdns.org/' },
     { t: 'Adobe Premiere Pro 2026', m: 'Pre-installed video editing suite for Windows 10/11 64-bit — 3-part 7z · ~5.06 GB — free download', ty: 'Downloads', u: 'adobe-premiere-pro-2026.html' },
     { t: 'Tips and PDFs', m: 'PDF downloads, handy tips & free guides', ty: 'Guides', u: 'tips.html' },
     { t: 'Why Ola Simulations MSTS', m: 'What makes the bay different', ty: 'Info', u: 'why-piravexbaymsts.html' },
